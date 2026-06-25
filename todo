@@ -1,0 +1,30 @@
+NOTES:
+    service is in .config/systemd/user
+    it runs debug build straight from the build dir here
+
+TODO: in order of priority
+
+solo maximize ignore when remaining window is edge to edge
+    - currently errooneous onclose
+
+Keybind to pin Alt+P
+    - Applies to floating windows
+    - Round top left corner
+    - window follows as you move workspaces
+    - leave it where you unpin it
+Keybind to pin Alt+Ctrl+P
+    - Applies to workspace
+    - workspace follows as you move workspaces on other monitor
+    - leave it where you unpin it
+    - Visual indicator with quickshell eventually
+
+
+
+start some windows as floating
+    - popterm
+remove bluetooth notificaitons
+add a notification daemon
+
+
+Keybind default to move multi-monitor workspaces up/down together
+    - pin a workspace to have in

@@ -1,0 +1,11 @@
+[Unit]
+Description=Niri daemon
+BindsTo=niri.service
+After=graphical-session.target
+
+[Service]
+ExecStart=%h/.local/bin/nirid daemon
+Restart=on-failure
+
+[Install]
+WantedBy=graphical-session.target
